@@ -1,0 +1,5 @@
+ADS_URI = 'http://local.adspower.net:50325/api/v1/browser/start'
+ADS_API_KEY = ''
+ADS_PROF_ID = ''
+TCAPCHA_API_KEY = ''
+MM_ADDRESS = '0x171c4E80E4cA6bBe95Eb38D9d226b52897350dBb'
